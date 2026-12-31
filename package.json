@@ -8,10 +8,10 @@
   "homepage": "https://www.made.app/mcp",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MunkeeAppsLLC/made-skills.git"
+    "url": "git+https://github.com/made-app/skills.git"
   },
   "bugs": {
-    "url": "https://github.com/MunkeeAppsLLC/made-skills/issues"
+    "url": "https://github.com/made-app/skills/issues"
   },
   "keywords": [
     "mcp",

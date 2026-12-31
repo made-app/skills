@@ -62,7 +62,7 @@ Use the `@made-app/mcp` shim (runs `mcp-remote` against `https://mcp.made.app/mc
 Install all 8 Made workflow skills into Claude Code, Codex, Cursor, or compatible agents:
 
 ```bash
-npx skills add MunkeeAppsLLC/made-skills
+npx skills add made-app/skills
 ```
 
 ### Included Skills
