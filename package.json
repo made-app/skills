@@ -1,0 +1,50 @@
+{
+  "name": "@made-app/mcp",
+  "version": "0.8.1",
+  "description": "Made AI Image, Video, Audio & Ads MCP CLI shim + agent skills for Claude, ChatGPT, Cursor, Codex, and Windsurf.",
+  "type": "module",
+  "license": "MIT",
+  "mcpName": "app.made/made-mcp",
+  "homepage": "https://www.made.app/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MunkeeAppsLLC/made-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MunkeeAppsLLC/made-skills/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "made",
+    "made-app",
+    "ai-video",
+    "ai-image",
+    "ai-ads",
+    "seedance",
+    "nano-banana",
+    "claude-skills",
+    "agent-skills"
+  ],
+  "bin": {
+    "made-mcp": "bin/made-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    ".mcp.json",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.21.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

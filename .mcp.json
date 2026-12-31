@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "made": {
+      "type": "http",
+      "url": "https://mcp.made.app/mcp"
+    }
+  }
+}
