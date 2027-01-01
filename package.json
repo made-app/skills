@@ -1,6 +1,6 @@
 {
   "name": "@made-app/mcp",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "description": "Made AI Image, Video, Audio & Ads MCP CLI shim + agent skills for Claude, ChatGPT, Cursor, Codex, and Windsurf.",
   "type": "module",
   "license": "MIT",
@@ -29,6 +29,9 @@
   ],
   "bin": {
     "made-mcp": "bin/made-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
   },
   "files": [
     "bin",
