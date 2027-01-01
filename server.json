@@ -3,7 +3,7 @@
   "name": "app.made/made-mcp",
   "title": "Made AI Image & Video Studio",
   "description": "AI image, video, audio & ads MCP: Seedance 2.6, Nano Banana 3, Kling, Veo, FLUX, AE & Blender.",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "websiteUrl": "https://www.made.app/mcp",
   "icons": [
     {
@@ -22,16 +22,48 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.made.app/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.made.app/ads/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.made.app/dev/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.made.app/studio/mcp"
     }
   ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@made-app/mcp",
-      "version": "0.8.1",
+      "version": "0.9.0",
       "transport": {
         "type": "stdio"
-      }
+      },
+      "environmentVariables": [
+        {
+          "name": "MADE_API_KEY",
+          "description": "Optional headless Made API key (made_sk_...) to skip browser OAuth for autonomous/CI runs.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "MADE_MCP_SURFACE",
+          "description": "Optional Made MCP surface: full (default), ads, dev, or studio.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "MADE_MCP_BUDGET_CENTS",
+          "description": "Optional pre-authorized per-call spend ceiling in cents (1-100000).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
     }
   ]
 }
