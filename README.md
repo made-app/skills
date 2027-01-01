@@ -96,7 +96,7 @@ const response = await openai.responses.create({
 ### Anthropic Messages API (`mcp_servers`)
 ```js
 const message = await anthropic.beta.messages.create({
-  model: "claude-sonnet-4-5",
+  model: "claude-sonnet-4-6",
   max_tokens: 2048,
   betas: ["mcp-client-2025-11-20"],
   mcp_servers: [
@@ -107,6 +107,7 @@ const message = await anthropic.beta.messages.create({
       authorization_token: process.env.MADE_API_KEY,
     },
   ],
+  tools: [{ type: "mcp_toolset", mcp_server_name: "made" }],
   messages: [{ role: "user", content: "Generate 4 product launch visuals using generate_batch." }],
 });
 ```
